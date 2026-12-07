@@ -496,7 +496,46 @@
               <li>Trained department users on Oracle Analytics Cloud and Oracle Guided Learning.</li>
               <li>Built a hiring tracker in Excel, automated with VBA, that handles candidate routing, interview emails, scheduling and IT notifications across six departments.</li>
               <li>Developed the tool that took the firm's candidate interview test fully online, replacing the previous manual process.</li>
-              <li>Designed and built, end to end, an in-house hiring application that replaced both tools: one place for candidate routing across departments, interview scheduling, automated candidate emails, the online interview test, and IT notifications for new hires.</li>
+              <li>Replaced both with an in-house hiring application that I designed and built end to end (below).</li>
+            </ul>
+          </li>
+          <li class="entry project">
+            <div class="entry-head">
+              <h4>In-house hiring application</h4>
+              <p class="when"><time datetime="2026">2026</time></p>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Role</dt><dd>Designed and built end to end</dd></div>
+              <div><dt>Stack</dt><dd>Python, FastAPI, SQLAlchemy, React, Vite, Microsoft 365 (Entra ID, Graph), pytest, Docker</dd></div>
+              <div><dt>Status</dt><dd>Built and handed over to the firm's development team</dd></div>
+            </dl>
+            <ul>
+              <li>Replaced the firm's Excel and Outlook candidate tracker with one web app for candidates, interviews, emails and online tests, tracking every candidate from first contact to hired, rejected or withdrawn.</li>
+              <li>Role-based access for admins, recruiters and associates, scoped by department, with transfers between departments that the receiving team accepts or declines.</li>
+              <li>Emails and interview invites go out from each recruiter's own mailbox through Microsoft 365 or a desktop Outlook connector, and candidate replies come back into the app.</li>
+              <li>Interview booking from templates using office hours and holidays, with automatic follow-up alerts and auto-closing of stale candidates.</li>
+              <li>A separate candidate test portal that opens only with a one-time code and runs locked down, with screen, camera and microphone recording and in-browser integrity checks.</li>
+              <li>Privacy built in: same-day deletion of test recordings, audit logging, and optional clear-out of personal details for closed candidates after 12 months.</li>
+            </ul>
+          </li>
+          <li class="entry project">
+            <div class="entry-head">
+              <h4>Consultant delivery desktop app</h4>
+              <p class="when"><time datetime="2026">2026</time></p>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Role</dt><dd>Designed and built end to end</dd></div>
+              <div><dt>Stack</dt><dd>Python, FastAPI, SQLite, React, Windows desktop (WebView2), GitHub Actions</dd></div>
+              <div><dt>Status</dt><dd>Shipped, with signed in-app updates</dd></div>
+            </dl>
+            <ul>
+              <li>Designed and shipped a Windows desktop app that brings together task tracking, Outlook follow-ups, project phases and Oracle Fusion configuration work for a consultant running several client engagements at once.</li>
+              <li>Built a configuration migration tool that exports, validates and edits Oracle Fusion setup packages and moves configuration between client instances, with row-level filtering that stays fast on 100,000-row packages.</li>
+              <li>Added an Excel round trip: packages open straight in Excel, and saved edits come back as a new version with a preview of rows added, changed and removed.</li>
+              <li>Tracked go-live readiness per module across SDD, build, SIT and UAT, plus go-live and hypercare dates, with one-click handover snapshots for when work passes to a teammate.</li>
+              <li>Integrated with Outlook to find clashing meetings and decline them with a message and suggested times, or cancel them when you're the organizer.</li>
+              <li>Added safety controls for client data: a production lock on configuration imports, encrypted credential storage, and shared logins that never include passwords.</li>
+              <li>Set up automated builds, about 400 automated tests, and signed-hash in-app updates through GitHub Actions.</li>
             </ul>
           </li>
         
@@ -600,7 +639,7 @@
           </div>
           <div class="ledger-row">
             <dt>Supporting background</dt>
-            <dd>Python, SQL, Power BI, Tableau, Excel VBA</dd>
+            <dd>Python, FastAPI, React, SQL, SQLite, Power BI, Tableau, Excel VBA, GitHub Actions</dd>
           </div>
         </dl>
 
