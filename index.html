@@ -45,6 +45,8 @@
     "Oracle General Ledger",
     "Oracle Cash Management",
     "Oracle Fixed Assets",
+    "Oracle Project Financial Management",
+    "Oracle Grants Management",
     "Oracle Budgetary Control",
     "Oracle EPM Planning",
     "Oracle Data Management",
@@ -138,7 +140,7 @@
         <figure class="flow" aria-labelledby="flow-caption">
           <svg class="flow-svg" viewBox="0 0 540 330" role="img" aria-labelledby="flow-title flow-desc">
             <title id="flow-title">How finance data moves through Oracle Fusion and EPM</title>
-            <desc id="flow-desc">Bank statements load into Cash Management, which posts to the General Ledger. Fixed Assets sends asset and depreciation journals to the General Ledger. General Ledger actuals load into EPM Planning and feed Financial Reporting. Approved budgets are written back from EPM Planning to Budgetary Control, which checks funds for transactions posting to the General Ledger.</desc>
+            <desc id="flow-desc">Bank statements load into Cash Management, which posts to the General Ledger. Fixed Assets sends asset and depreciation journals to the General Ledger. Projects and Grants sends project and grant costs to the General Ledger. General Ledger actuals load into EPM Planning and feed Financial Reporting. Approved budgets are written back from EPM Planning to Budgetary Control, which checks funds for transactions posting to the General Ledger.</desc>
             <defs>
               <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                 <path d="M0 0 L10 5 L0 10 z" class="arrow-head"/>
@@ -152,6 +154,7 @@
               <path class="edge" d="M465 98 V243" marker-end="url(#arrow)"/>
               <path class="edge" d="M410 248 C 392 196, 368 148, 332 100" marker-end="url(#arrow)"/>
               <path class="edge" d="M140 252 C 172 220, 196 160, 214 100" marker-end="url(#arrow)"/>
+              <path class="edge" d="M142 168 C 168 156, 186 118, 202 92" marker-end="url(#arrow)"/>
             </g>
 
             <g class="edge-labels">
@@ -162,6 +165,7 @@
               <text x="352" y="210" text-anchor="end">funds</text>
               <text x="352" y="226" text-anchor="end">check</text>
               <text x="196" y="206" text-anchor="start" class="label-fa">journals</text>
+              <text x="160" y="132" text-anchor="end">costs</text>
             </g>
 
             <g class="nodes">
@@ -170,6 +174,7 @@
               <g class="node n2"><rect x="400" y="44" width="130" height="52" rx="10"/><text class="t-one" x="465" y="75">EPM Planning</text><text class="t-two" x="465" y="63">EPM</text><text class="t-two" x="465" y="86">Planning</text></g>
               <g class="node n3"><rect x="205" y="246" width="130" height="52" rx="10"/><text class="t-one" x="270" y="277">Financial Reporting</text><text class="t-two" x="270" y="265">Financial</text><text class="t-two" x="270" y="288">Reporting</text></g>
               <g class="node n5"><rect x="10" y="246" width="130" height="52" rx="10"/><text class="t-one" x="75" y="277">Fixed Assets</text><text class="t-two" x="75" y="265">Fixed</text><text class="t-two" x="75" y="288">Assets</text></g>
+              <g class="node n6"><rect x="10" y="145" width="130" height="52" rx="10"/><text class="t-one" x="75" y="176">Projects &amp; Grants</text><text class="t-two" x="75" y="164">Projects</text><text class="t-two" x="75" y="187">&amp; Grants</text></g>
               <g class="node n4"><rect x="400" y="246" width="130" height="52" rx="10"/><text class="t-one" x="465" y="277">Budgetary Control</text><text class="t-two" x="465" y="265">Budgetary</text><text class="t-two" x="465" y="288">Control</text></g>
               <text class="source-label" x="12" y="22">bank statements (BAI2)</text>
               <path class="edge edge-in" d="M75 30 V42" />
@@ -183,6 +188,7 @@
               <circle r="4" class="pulse p4"/>
               <circle r="4" class="pulse p5"/>
               <circle r="4" class="pulse p6"/>
+              <circle r="4" class="pulse p7"/>
             </g>
           </svg>
           <figcaption id="flow-caption">How finance data moves through the Oracle Fusion and EPM setups I configure.</figcaption>
@@ -400,7 +406,36 @@
           </li>
           <li class="entry project">
             <div class="entry-head">
-              <h4>Municipal Client, British Columbia</h4>
+              <h4>Municipal Client, British Columbia: Projects and Grants</h4>
+              <p class="when"><time datetime="2026-11">Nov 2026</time> to present</p>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Role</dt><dd>Projects and Grants Lead</dd></div>
+              <div><dt>Modules</dt><dd>Project Financial Management, Grants Management</dd></div>
+              <div><dt>Phase</dt><dd>End-to-end implementation, requirements through go-live</dd></div>
+            </dl>
+            <dl class="phase-list">
+              <div><dt>Requirements and Solution Design</dt><dd>Leading requirements and design workshops for project costing, project budgets and grant management, and turning them into the solution design and functional specifications.</dd></div>
+              <div><dt>Configuration</dt><dd>Configuring Project Financial Management and Grants Management to the approved design, including project types and templates, costing, budgets, awards and sponsors, and the accounting that flows to General Ledger.</dd></div>
+              <div><dt>Conference Room Pilots</dt><dd>Leading the CRPs for Projects and Grants.</dd></div>
+              <div><dt>Training</dt><dd>Leading train-the-trainer sessions and creating the user guides for Projects and Grants.</dd></div>
+              <div><dt>User Acceptance Testing</dt><dd>Preparing and supporting UAT scenarios across project setup, costing, budgets and grant awards.</dd></div>
+              <div><dt>Cutover and Go-Live</dt><dd>Leading cutover, go-live and hypercare for Projects and Grants.</dd></div>
+              <div><dt>Reporting</dt><dd>Building project and grant reports for finance users.</dd></div>
+            </dl>
+            <details class="tech">
+              <summary>View technical details</summary>
+              <div class="tech-body">
+                <p class="tech-label">Business need</p>
+                <p>Bring the municipality's capital projects and grant funding into Oracle Cloud, with project and grant costs accounted to General Ledger.</p>
+                <p class="tech-label">Status</p>
+                <p>In progress. A new project with the same client, started in November 2026.</p>
+              </div>
+            </details>
+          </li>
+          <li class="entry project">
+            <div class="entry-head">
+              <h4>Municipal Client, British Columbia: General Ledger and Fixed Assets</h4>
               <p class="when"><time datetime="2026-10">Oct 2026</time> to present</p>
             </div>
             <dl class="project-meta">
@@ -461,6 +496,7 @@
               <li>Trained department users on Oracle Analytics Cloud and Oracle Guided Learning.</li>
               <li>Built a hiring tracker in Excel, automated with VBA, that handles candidate routing, interview emails, scheduling and IT notifications across six departments.</li>
               <li>Developed the tool that took the firm's candidate interview test fully online, replacing the previous manual process.</li>
+              <li>Designed and built, end to end, an in-house hiring application that replaced both tools: one place for candidate routing across departments, interview scheduling, automated candidate emails, the online interview test, and IT notifications for new hires.</li>
             </ul>
           </li>
         
@@ -544,7 +580,7 @@
         <dl class="ledger">
           <div class="ledger-row">
             <dt>Oracle Fusion Financials</dt>
-            <dd>General Ledger, journal approvals, chart of accounts, cross-validation rules, journal processing, accounting controls, Budgetary Control, Cash Management, Financial Reporting Studio, Fixed Assets (current engagement)</dd>
+            <dd>General Ledger, journal approvals, chart of accounts, cross-validation rules, journal processing, accounting controls, Budgetary Control, Cash Management, Financial Reporting Studio, Fixed Assets, Project Financial Management and Grants Management (current engagements)</dd>
           </div>
           <div class="ledger-row">
             <dt>Oracle EPM</dt>

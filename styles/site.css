@@ -798,6 +798,7 @@ p { margin: 0 0 1rem; }
 .n3 { --i: 3; }
 .n4 { --i: 4; }
 .n5 { --i: 5; }
+.n6 { --i: 6; }
 .p0 { offset-path: path('M75 28 V44'); --d: 0s; }
 .p1 { offset-path: path('M142 70 H204'); --d: .4s; }
 .p2 { offset-path: path('M337 70 H399'); --d: 1.1s; }
@@ -805,6 +806,7 @@ p { margin: 0 0 1rem; }
 .p4 { offset-path: path('M465 98 V245'); --d: 2.2s; }
 .p5 { offset-path: path('M410 248 C 392 196, 368 148, 332 100'); --d: 2.9s; }
 .p6 { offset-path: path('M140 252 C 172 220, 196 160, 214 100'); --d: .8s; }
+.p7 { offset-path: path('M142 168 C 168 156, 186 118, 202 92'); --d: 1.9s; }
 
 /* Footer link meets the 24px minimum target size */
 .footer-inner a { display: inline-flex; align-items: center; min-height: 32px; }
